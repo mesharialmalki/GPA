@@ -1,0 +1,34 @@
+<div class="app-wrapper">
+    <aside class="sidebar">
+        <div class="glass-card main-stats">
+            <small>CUMULATIVE GPA</small>
+            <h1 id="gpa-display">4.00</h1>
+            <div class="progress-container">
+                <div id="gpa-bar-fill" class="progress-bar"></div>
+            </div>
+            <p id="standing-badge" class="badge">Honor Roll</p>
+        </div>
+        
+        <div class="glass-card goal-section">
+            <h3>Target Calculator</h3>
+            <div class="input-group">
+                <label>Goal GPA</label>
+                <input type="number" id="target-gpa" step="0.01" placeholder="3.80">
+            </div>
+            <p id="goal-advice" class="hint">Enter a target to see requirements.</p>
+        </div>
+    </aside>
+
+    <main class="content">
+        <div class="header-actions">
+            <h2>Academic Journey</h2>
+            <div class="button-group">
+                <button id="add-semester" class="btn-primary">Add Term</button>
+                <button id="export-btn" class="btn-outline">Export Data</button>
+            </div>
+        </div>
+
+        <div id="semesters-container">
+            </div>
+    </main>
+</div>
